@@ -1,0 +1,21 @@
+{
+  "name": "tactical-squad-checkin",
+  "version": "1.0.0",
+  "description": "战术小队H战队OP打卡系统",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "build": "echo 'No build step required'"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "keywords": ["打卡", "战术小队", "OP"],
+  "author": "H战队",
+  "license": "MIT"
+}
